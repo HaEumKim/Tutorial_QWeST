@@ -4,34 +4,44 @@
 
 This tutorial aims to equip atmospheric scientists with the conceptual and practical tools to identify computational opportunities for quantum computing, formulate their own research problems in a quantum-compatible manner, and design and evaluate quantum or hybrid algorithms.
 
-Rather than introducing quantum computing solely through a sequence of gates and established algorithms, the tutorial begins by independently examining the computational characteristics of quantum algorithms and atmospheric science problems. It then connects the two perspectives and concludes with a step-by-step worked example.
+The tutorial begins with a minimal mathematical model of quantum computing expressed in the familiar language of linear algebra and probability. It progressively introduces the structure of quantum information and computation, using that structure to explain the strengths and limitations of quantum algorithms. It then independently examines the computational characteristics of atmospheric science problems, connects the two perspectives, and concludes with a step-by-step worked example.
 
 ## Table of Contents
 
-### 1. Understanding Quantum Algorithms
+### 1. Computational Characteristics of Quantum Algorithms
 
-**1.1. Overview of Quantum Computing and Quantum Algorithms**
+[Section 1 draft](sec1.md)
 
-- Classical versus quantum computation
-- Quantum information representation and processing
-- Superposition, interference, and entanglement
-- General structure of quantum algorithms
+**1.1. Quantum Computing as a Mathematical Model**
 
-**1.2. Strengths of Quantum Algorithms**
+- Input: a normalized complex vector
+- Computation: a unitary transformation
+- Output: a random sample obtained from squared magnitudes
+
+**1.2. Structure of Quantum Information**
+
+- Qubits and tensor products
+- Exponential state space
+
+**1.3. Structure of Quantum Computation**
+
+- Basic operations and their composition
+- Quantum interference
+
+**1.4. Strengths of Quantum Algorithms**
 
 - Representation of high-dimensional states
-- Quantum interference and computational speedup
 - Exploiting mathematical structures
-- Computational complexity and quantum advantage
+- Mechanisms of computational speedup
 
-**1.3. Limitations of Quantum Algorithms**
+**1.5. Limitations of Quantum Algorithms**
 
 - Data encoding and state preparation
+- Implementation of quantum transformations
 - Measurement and information extraction
-- Quantum circuit depth and hardware noise
-- End-to-end computational cost
+- Hardware noise and end-to-end computational cost
 
-**1.4. Major Classes of Quantum Algorithms**
+**1.6. Major Classes of Quantum Algorithms**
 
 - Searching and optimization
 - Linear algebra
@@ -130,7 +140,7 @@ A Lorenz-63 ensemble problem is a potential worked example. The specific problem
 
 | Section | Guiding question |
 | --- | --- |
-| 1 | What kinds of computations can quantum computers perform effectively? |
+| 1 | What are the basic computational rules of quantum computing, and how do its strengths and limitations follow from its structure? |
 | 2 | Why are our atmospheric science problems computationally challenging? |
 | 3 | Which parts of those problems are suitable candidates for quantum algorithms, and how can we design such algorithms? |
 | 4 | How can we implement, verify, and evaluate these algorithms? |
