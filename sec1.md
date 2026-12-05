@@ -79,12 +79,16 @@ provides an estimate of $p(i)=|y_i|^2$. For example, in Figure 1, index 2 is rec
 
 Together, these three rules describe the basic computational model that we will use throughout this tutorial:
 
-$$
+$
+\underbrace{
 \mathbf{x}
 \xrightarrow{\ U\ }
 \mathbf{y}
-\xrightarrow{\ \mathrm{measurement}\ }
-i\sim p(i).
-$$
+\xrightarrow{\ \mathrm{readout}\ }
+i\sim p(i)
+}_{\text{single run}}
+\xrightarrow{\ \mathrm{repeat\ runs}\ }
+\hat{p}(i)\approx p(i).
+$
 
 In the following subsections, we will build upon this model by examining the structure of the vectors and transformations in more detail.
