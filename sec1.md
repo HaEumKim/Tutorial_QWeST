@@ -6,7 +6,7 @@ We begin with a mathematical description of quantum computing. At this stage, we
 
 ![A normalized input vector is transformed by a unitary matrix, followed by a random measurement outcome.](figures/computational_model.svg)
 
-*Figure 1. A high-level mathematical model of quantum computation: input, computation, and output.*
+**Figure 1.** *A high-level mathematical model of quantum computation over time.* A normalized state vector $\mathbf{x}$ is transformed by a unitary matrix $U$ into $\mathbf{y}=U\mathbf{x}$ inside the computer, where neither vector is directly observable. Measurement reveals only a single basis index $i$, sampled with probability $p(i)=|y_i|^2$; repeated independent runs allow this probability distribution to be estimated.
 
 ### Rule 1. Input: A normalized vector
 
