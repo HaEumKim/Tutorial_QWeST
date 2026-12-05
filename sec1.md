@@ -1,0 +1,80 @@
+# 1. Computational Characteristics of Quantum Algorithms
+
+## 1.1. Quantum Computing as a Mathematical Model
+
+We begin with a mathematical description of quantum computing. At this stage, we do not need to know how a quantum computer is physically implemented. We can describe a basic quantum computation using three rules of linear algebra and probability: represent information as a vector, transform the vector by a matrix, and obtain an output by sampling from a probability distribution.
+
+![A normalized input vector is transformed by a unitary matrix, followed by a random measurement outcome.](figures/computational_model.svg)
+
+*Figure 1. A high-level mathematical model of quantum computation: input, computation, and output.*
+
+### Rule 1. Input: A normalized vector
+
+The computation starts with a prepared vector
+
+$$
+\mathbf{x} =
+\begin{pmatrix}
+x_1 \\
+x_2 \\
+\vdots \\
+x_N
+\end{pmatrix}
+\in \mathbb{C}^{N},
+\qquad
+\|\mathbf{x}\|_2^2 =
+\sum_{i=1}^{N}|x_i|^2=1.
+$$
+
+This vector is called a quantum state. For now, $N$ denotes the dimension of the vector.
+
+### Rule 2. Computation: A unitary transformation
+
+The computation transforms the input vector into another vector,
+
+$$
+\mathbf{y}=U\mathbf{x},
+$$
+
+where $U$ is an $N\times N$ unitary matrix, satisfying
+
+$$
+U^\dagger U=I.
+$$
+
+Here, $U^\dagger$ denotes the conjugate transpose of $U$. This condition ensures that the transformation preserves the norm:
+
+$$
+\|\mathbf{y}\|_2^2
+=\mathbf{x}^\dagger U^\dagger U\mathbf{x}
+=\mathbf{x}^\dagger\mathbf{x}
+=1.
+$$
+
+### Rule 3. Output: A random sample
+
+The final step, called measurement, returns an index $i\in\{1,\ldots,N\}$ with probability
+
+$$
+p(i)=|y_i|^2.
+$$
+
+Since $\mathbf{y}$ is normalized, these probabilities satisfy
+
+$$
+\sum_{i=1}^{N}p(i)=1.
+$$
+
+The output of a single run is therefore an index sampled from this probability distribution, rather than the vector $\mathbf{y}$ itself.
+
+Together, these three rules describe the basic computational model that we will use throughout this tutorial:
+
+$$
+\mathbf{x}
+\xrightarrow{\ U\ }
+\mathbf{y}
+\xrightarrow{\ \mathrm{measurement}\ }
+i\sim p(i).
+$$
+
+In the following subsections, we will build upon this model by examining the structure of the vectors and transformations in more detail.
