@@ -71,24 +71,26 @@ To estimate the probability distribution, we reset the computer, prepare the sam
 
 After $M$ independent runs, let $n_i$ be the number of times index $i$ is recorded. Its relative frequency
 
-$
+```math
 \hat{p}(i)=\frac{n_i}{M}
-$
+```
 
 provides an estimate of $p(i)=|y_i|^2$. For example, in Figure 1, index 2 is recorded 62 times in 100 runs, giving $\hat{p}(2)=0.62$.
 
 Together, these three rules describe the basic computational model that we will use throughout this tutorial:
 
-$
+```math
 \underbrace{
 \mathbf{x}
-\xrightarrow{\ U\ }
+\xrightarrow{U}
 \mathbf{y}
-\xrightarrow{\ \mathrm{readout}\ }
-i\sim p(i)
+\xrightarrow{\mathrm{readout}}
+i
 }_{\text{single run}}
-\xrightarrow{\ \mathrm{repeat\ runs}\ }
-\hat{p}(i)\approx p(i).
-$
+\xrightarrow{\mathrm{repeat\ runs}}
+\hat{\mathbf{p}}\approx\mathbf{p}.
+```
+
+Here, $\mathbf{p}=(p(1),\ldots,p(N))^{\mathsf{T}}$ is the probability distribution, and $\hat{\mathbf{p}}=(\hat{p}(1),\ldots,\hat{p}(N))^{\mathsf{T}}$ is its estimate obtained from repeated runs.
 
 In the following subsections, we will build upon this model by examining the structure of the vectors and transformations in more detail.
