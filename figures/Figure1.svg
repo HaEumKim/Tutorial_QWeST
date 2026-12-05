@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum computing as a mathematical model, along time</title>
+  <desc id="desc">Time runs from left to right. A normalized vector x is transformed by a unitary matrix U into y = Ux inside an unobservable region. Measurement at the boundary yields a single basis state e_i and index i with probability p(i) = |y_i|^2. Repeating the run 100 times produces a histogram approximating |y_i|^2.</desc>
+
+  <defs>
+    
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <linearGradient id="quantumBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eef0f8" />
+      <stop offset="100%" stop-color="#e7eaf5" />
+    </linearGradient>
+
+    <linearGradient id="classicalBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8f5ef" />
+      <stop offset="100%" stop-color="#eff8f4" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="392" fill="#ffffff" />
+
+  
+  
+  <rect x="14" y="14" width="902" height="364" rx="14" fill="url(#classicalBg)" stroke="#d2e6dd" stroke-width="1" />
+  
+  <path d="M 28 14 H 684 V 378 H 28 A 14 14 0 0 1 14 364 V 28 A 14 14 0 0 1 28 14 Z" fill="url(#quantumBg)" />
+  
+  <path d="M 28 18 H 680 V 374 H 28 A 10 10 0 0 1 18 364 V 28 A 10 10 0 0 1 28 18 Z" fill="none" stroke="#d5daeb" stroke-width="1" />
+
+  
+  <line x1="684" y1="14" x2="684" y2="378" stroke="#7d87b0" stroke-width="1.6" stroke-dasharray="5 4" />
+
+  
+  <text x="349" y="40" font-size="12" text-anchor="middle" fill="#434e8a" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="bold" letter-spacing="1.6">NOT DIRECTLY OBSERVABLE</text>
+  <text x="800" y="40" font-size="12" text-anchor="middle" fill="#0b6e51" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="bold" letter-spacing="1.6">OBSERVABLE</text>
+  <text x="800" y="72" font-size="18" text-anchor="middle" fill="#5e6b73" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="500">One run</text>
+
+  
+  <g stroke="#cfd5e6" stroke-width="1" stroke-dasharray="2 4">
+    <line x1="68" y1="158" x2="900" y2="158" />
+    <line x1="68" y1="192" x2="900" y2="192" />
+    <line x1="68" y1="226" x2="900" y2="226" />
+    <line x1="68" y1="260" x2="900" y2="260" />
+  </g>
+
+  
+  <rect x="86" y="177" width="498" height="30" rx="4" fill="#ea8143" opacity="0.09" />
+
+  
+  <g font-size="15" text-anchor="middle" fill="#6c7286" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <text x="48" y="163">1</text>
+    <text x="48" y="197">2</text>
+    <text x="48" y="231">3</text>
+    <text x="48" y="265">4</text>
+  </g>
+
+  
+  
+  <text x="142" y="86" font-size="18" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-weight="bold">x</tspan><tspan dx="4">∈ ℂ</tspan><tspan dy="-6" font-size="12">N</tspan>
+  </text>
+  <text x="142" y="114" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan>‖</tspan><tspan font-weight="bold">x</tspan><tspan>‖</tspan><tspan dy="5" font-size="11">2</tspan><tspan dy="-11" font-size="11">2</tspan><tspan dy="6" dx="4">= 1</tspan>
+  </text>
+
+  
+  <path d="M 94 136 H 86 V 282 H 94 M 190 136 H 198 V 282 H 190" fill="none" stroke="#1f2433" stroke-width="1.6" stroke-linejoin="round" />
+
+  
+  <rect x="98" y="150" width="32.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="178" y="163" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">x</tspan><tspan dy="4" font-size="11">1</tspan></text>
+
+  <rect x="98" y="184" width="56.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="178" y="197" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">x</tspan><tspan dy="4" font-size="11">2</tspan></text>
+
+  <rect x="98" y="218" width="24.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="178" y="231" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">x</tspan><tspan dy="4" font-size="11">3</tspan></text>
+
+  <rect x="98" y="252" width="40.8" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="178" y="265" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">x</tspan><tspan dy="4" font-size="11">4</tspan></text>
+
+  
+  
+  <line x1="204" y1="209" x2="236" y2="209" stroke="#b9500f" stroke-width="2" stroke-linecap="round" />
+  <polygon points="233,204 242,209 233,214" fill="#b9500f" />
+
+  
+  <text x="322" y="112" font-size="21" text-anchor="middle" fill="#b9500f" font-family="&#39;Times New Roman&#39;, Times, serif" font-style="italic">U</text>
+
+  
+  <path d="M 254 136 H 246 V 282 H 254 M 390 136 H 398 V 282 H 390" fill="none" stroke="#b9500f" stroke-width="1.6" stroke-linejoin="round" />
+
+  
+  
+  <rect x="256" y="143" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.62" />
+  <rect x="290" y="143" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.38" />
+  <rect x="324" y="143" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.70" />
+  <rect x="358" y="143" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.82" />
+  
+  <rect x="256" y="177" width="30" height="30" rx="3" fill="#ea8143" fill-opacity="0.45" />
+  <rect x="290" y="177" width="30" height="30" rx="3" fill="#ea8143" fill-opacity="0.98" />
+  <rect x="324" y="177" width="30" height="30" rx="3" fill="#ea8143" fill-opacity="0.45" />
+  <rect x="358" y="177" width="30" height="30" rx="3" fill="#ea8143" fill-opacity="0.52" />
+  
+  <rect x="256" y="211" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.70" />
+  <rect x="290" y="211" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.38" />
+  <rect x="324" y="211" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.62" />
+  <rect x="358" y="211" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.82" />
+  
+  <rect x="256" y="245" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.82" />
+  <rect x="290" y="245" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.52" />
+  <rect x="324" y="245" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.82" />
+  <rect x="358" y="245" width="30" height="30" rx="3" fill="#ee945d" fill-opacity="0.30" />
+
+  
+  <rect x="254" y="178" width="136" height="28" rx="5" fill="#fffaf7" fill-opacity="0.92" stroke="#d97336" stroke-width="1.2" />
+  <text x="322" y="197" font-size="15.5" text-anchor="middle" fill="#7a3206" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-style="italic">y</tspan><tspan dy="4" font-size="10.5">i</tspan><tspan dy="-4" dx="3">=</tspan><tspan dx="3">Σ</tspan><tspan dy="4" font-size="10.5">j</tspan><tspan dy="-4" dx="3" font-style="italic">U</tspan><tspan dy="4" font-size="10.5">ij</tspan><tspan dy="-4" dx="2" font-style="italic">x</tspan><tspan dy="4" font-size="10.5">j</tspan>
+  </text>
+
+  
+  <text x="322" y="306" font-size="16.5" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-weight="bold">y</tspan><tspan dx="4">=</tspan><tspan dx="4" font-style="italic">U</tspan><tspan font-weight="bold">x</tspan>
+  </text>
+  <text x="322" y="328" font-size="16.5" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-style="italic">U</tspan><tspan dy="-6" font-size="11">†</tspan><tspan dy="6" font-style="italic">U</tspan><tspan dx="4">=</tspan><tspan dx="4" font-weight="bold">I</tspan>
+  </text>
+
+  
+  <line x1="404" y1="209" x2="438" y2="209" stroke="#b9500f" stroke-width="2" stroke-linecap="round" />
+  <polygon points="435,204 444,209 435,214" fill="#b9500f" />
+
+  
+  <text x="504" y="112" font-size="19" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-weight="bold">y</tspan><tspan dx="4">=</tspan><tspan dx="4" font-style="italic">U</tspan><tspan font-weight="bold">x</tspan>
+  </text>
+
+  
+  <path d="M 456 136 H 448 V 282 H 456 M 552 136 H 560 V 282 H 552" fill="none" stroke="#1f2433" stroke-width="1.6" stroke-linejoin="round" />
+
+  
+  <rect x="460" y="150" width="16.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="540" y="163" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">1</tspan></text>
+
+  <rect x="460" y="184" width="64.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="540" y="197" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">2</tspan></text>
+
+  <rect x="460" y="218" width="40.0" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="540" y="231" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">3</tspan></text>
+
+  <rect x="460" y="252" width="21.2" height="16" rx="2.5" fill="#4f9be0" />
+  <text x="540" y="265" font-size="17" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif"><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">4</tspan></text>
+
+  
+  
+  <line x1="566" y1="209" x2="726" y2="209" stroke="#1f2433" stroke-width="2" stroke-linecap="round" />
+  <polygon points="723,204 732,209 723,214" fill="#1f2433" />
+
+  
+  <rect x="662" y="191" width="44" height="36" rx="6" fill="#23283e" stroke="#ffffff" stroke-width="1.5" />
+  <path d="M 671 218 A 13 13 0 0 1 697 218" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="684" y1="218" x2="692" y2="202" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" />
+
+  
+  <text x="684" y="256" font-size="16.5" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-style="italic">p</tspan><tspan>(</tspan><tspan font-style="italic">i</tspan><tspan>) = |</tspan><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">i</tspan><tspan dy="-4">|</tspan><tspan dy="-6" font-size="11">2</tspan>
+  </text>
+
+  
+  <text x="762" y="112" font-size="19" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-weight="bold">e</tspan><tspan dy="4" font-size="12" font-style="italic">i</tspan>
+  </text>
+
+  
+  <path d="M 744 136 H 738 V 282 H 744 M 780 136 H 786 V 282 H 780" fill="none" stroke="#0b6e51" stroke-width="1.6" stroke-linejoin="round" />
+
+  
+  <text x="762" y="163" font-size="17" text-anchor="middle" fill="#8b969e" font-family="&#39;Times New Roman&#39;, Times, serif">0</text>
+  <circle cx="762" cy="192" r="13" fill="#17a57b" filter="url(#glow)" />
+  <text x="762" y="198" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="&#39;Times New Roman&#39;, Times, serif">1</text>
+  <text x="762" y="231" font-size="17" text-anchor="middle" fill="#8b969e" font-family="&#39;Times New Roman&#39;, Times, serif">0</text>
+  <text x="762" y="265" font-size="17" text-anchor="middle" fill="#8b969e" font-family="&#39;Times New Roman&#39;, Times, serif">0</text>
+
+  
+  <line x1="792" y1="192" x2="808" y2="192" stroke="#0b6e51" stroke-width="1.8" stroke-linecap="round" />
+  <polygon points="805,187 813,192 805,197" fill="#0b6e51" />
+
+  
+  <rect x="816" y="176" width="68" height="32" rx="6" fill="#ffffff" stroke="#0b6e51" stroke-width="1.6" />
+  <text x="850" y="198" font-size="18" text-anchor="middle" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan font-style="italic">i</tspan><tspan dx="4">=</tspan><tspan dx="4">2</tspan>
+  </text>
+
+  
+  <line x1="68" y1="348" x2="846" y2="348" stroke="#1f2433" stroke-width="1.5" stroke-linecap="round" />
+  <polygon points="844,343 854,348 844,353" fill="#1f2433" />
+  <text x="860" y="352" font-size="13" text-anchor="start" fill="#1f2433" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif">Time</text>
+
+  
+  <line x1="142" y1="343" x2="142" y2="353" stroke="#1f2433" stroke-width="1.5" />
+  <text x="142" y="369" font-size="13" text-anchor="middle" fill="#1f2433" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif">prepare</text>
+
+  
+  <line x1="322" y1="343" x2="322" y2="353" stroke="#1f2433" stroke-width="1.5" />
+  <text x="322" y="369" font-size="13" text-anchor="middle" fill="#1f2433" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif">evolve</text>
+
+  
+  <line x1="684" y1="343" x2="684" y2="353" stroke="#1f2433" stroke-width="1.5" />
+  <text x="684" y="369" font-size="13" text-anchor="middle" fill="#1f2433" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif">measure</text>
+
+  
+  <rect x="932" y="14" width="254" height="364" rx="14" fill="url(#classicalBg)" stroke="#d2e6dd" stroke-width="1" />
+
+  <text x="1059" y="40" font-size="12" text-anchor="middle" fill="#0b6e51" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="bold" letter-spacing="1.5">REPEAT THE RUN</text>
+  <text x="1059" y="72" font-size="19" text-anchor="middle" fill="#1f2433" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="500">×100</text>
+
+  
+  <line x1="956" y1="136" x2="956" y2="282" stroke="#1f2433" stroke-width="1.5" stroke-linecap="round" />
+
+  
+  
+  <rect x="956" y="149" width="8" height="18" rx="2" fill="#17a57b" />
+  <text x="1116" y="163" font-size="16" text-anchor="start" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan>≈ |</tspan><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">1</tspan><tspan dy="-4">|</tspan><tspan dy="-6" font-size="11">2</tspan>
+  </text>
+
+  
+  <rect x="956" y="183" width="124" height="18" rx="2" fill="#17a57b" />
+  <text x="1116" y="197" font-size="16" text-anchor="start" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan>≈ |</tspan><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">2</tspan><tspan dy="-4">|</tspan><tspan dy="-6" font-size="11">2</tspan>
+  </text>
+
+  
+  <rect x="956" y="217" width="48" height="18" rx="2" fill="#17a57b" />
+  <text x="1116" y="231" font-size="16" text-anchor="start" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan>≈ |</tspan><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">3</tspan><tspan dy="-4">|</tspan><tspan dy="-6" font-size="11">2</tspan>
+  </text>
+
+  
+  <rect x="956" y="251" width="20" height="18" rx="2" fill="#17a57b" />
+  <text x="1116" y="265" font-size="16" text-anchor="start" fill="#1f2433" font-family="&#39;Times New Roman&#39;, Times, serif">
+    <tspan>≈ |</tspan><tspan font-style="italic">y</tspan><tspan dy="4" font-size="11">4</tspan><tspan dy="-4">|</tspan><tspan dy="-6" font-size="11">2</tspan>
+  </text>
+</svg>
