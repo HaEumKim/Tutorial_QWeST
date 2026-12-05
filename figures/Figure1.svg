@@ -106,8 +106,7 @@
   </g>
  </g>
 </svg>
-<line x1="148" y1="209" x2="172" y2="209" stroke="#b9500f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aro)"/>
-<svg x="242.500" y="102.500" width="15.000" height="15.000" viewBox="0 0 15 15"><g id="m7_figure_1">
+<path d="M148 206.5 H336 V201.5 L348 209 L336 216.5 V211.5 H148 Z" fill="#b9500f" stroke="none"/><svg x="242.500" y="102.500" width="15.000" height="15.000" viewBox="0 0 15 15"><g id="m7_figure_1">
   
   <g id="m7_text_1">
    <!-- $U$ -->
@@ -120,8 +119,7 @@
   </g>
  </g>
 </svg>
-<path d="M185 137H178V285H185M315 137H322V285H315" fill="none" stroke="#b9500f" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="185" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.4673"/>
+<rect x="178" y="137" width="144" height="148" rx="2" fill="#fff8f2" stroke="#c65c24" stroke-width="1.15"/><rect x="182" y="177" width="136" height="30" rx="3" fill="#ea8143" opacity="0.085" stroke="none"/><rect x="185" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.4673"/>
 <rect x="218" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.2663"/>
 <rect x="251" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.5327"/>
 <rect x="284" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.6534"/>
@@ -138,7 +136,6 @@
 <rect x="251" y="246" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.6534"/>
 <rect x="284" y="246" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.1985"/>
 <rect x="182" y="177" width="136" height="30" rx="3" fill="none" stroke="#c65c24" stroke-width="1.3"/>
-<line x1="326" y1="209" x2="348" y2="209" stroke="#b9500f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aro)"/>
 <svg x="374.500" y="101.000" width="49.000" height="16.000" viewBox="0 0 49 16"><g id="m10_figure_1">
   
   <g id="m10_text_1">
@@ -397,8 +394,7 @@
   </g>
  </g>
 </svg>
-<line x1="843" y1="209" x2="867" y2="209" stroke="#b9500f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aro)"/>
-<svg x="937.500" y="102.500" width="15.000" height="15.000" viewBox="0 0 15 15"><g id="m23_figure_1">
+<path d="M843 206.5 H1031 V201.5 L1043 209 L1031 216.5 V211.5 H843 Z" fill="#b9500f" stroke="none"/><svg x="937.500" y="102.500" width="15.000" height="15.000" viewBox="0 0 15 15"><g id="m23_figure_1">
   
   <g id="m23_text_1">
    <!-- $U$ -->
@@ -411,8 +407,7 @@
   </g>
  </g>
 </svg>
-<path d="M880 137H873V285H880M1010 137H1017V285H1010" fill="none" stroke="#b9500f" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="880" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.4673"/>
+<rect x="873" y="137" width="144" height="148" rx="2" fill="#fff8f2" stroke="#c65c24" stroke-width="1.15"/><rect x="877" y="211" width="136" height="30" rx="3" fill="#ea8143" opacity="0.085" stroke="none"/><rect x="880" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.4673"/>
 <rect x="913" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.2663"/>
 <rect x="946" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.5327"/>
 <rect x="979" y="144" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.6534"/>
@@ -429,7 +424,6 @@
 <rect x="946" y="246" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.6534"/>
 <rect x="979" y="246" width="28" height="28" rx="2" fill="#ea8143" stroke="none" stroke-width="1" opacity="0.1985"/>
 <rect x="877" y="211" width="136" height="30" rx="3" fill="none" stroke="#c65c24" stroke-width="1.3"/>
-<line x1="1021" y1="209" x2="1043" y2="209" stroke="#b9500f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aro)"/>
 <svg x="1089.500" y="102.500" width="9.000" height="13.000" viewBox="0 0 9 13"><g id="m24_figure_1">
   
   <g id="m24_text_1">
