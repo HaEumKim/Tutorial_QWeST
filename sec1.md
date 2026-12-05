@@ -4,7 +4,7 @@
 
 We begin with a mathematical description of quantum computing. At this stage, we do not need to know how a quantum computer is physically implemented. We can describe a basic quantum computation using three rules of linear algebra and probability: represent information as a vector, transform the vector by a matrix, and obtain an output by sampling from a probability distribution.
 
-![A normalized input vector is transformed by a unitary matrix, followed by a random measurement outcome.](figures/computational_model.svg)
+![A normalized input vector is transformed by a unitary matrix, followed by a random measurement outcome.](figures/Figure1.svg)
 
 **Figure 1.** *A high-level mathematical model of quantum computation over time.* A normalized state vector $\mathbf{x}$ is transformed by a unitary matrix $U$ into $\mathbf{y}=U\mathbf{x}$ inside the computer, where neither vector is directly observable. Measurement reveals only a single basis index $i$, sampled with probability $p(i)=|y_i|^2$; repeated independent runs allow this probability distribution to be estimated.
 
