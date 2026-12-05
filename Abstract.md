@@ -1,0 +1,136 @@
+# Tutorial: Quantum Algorithms for Atmospheric Science
+
+## Objective
+
+This tutorial aims to equip atmospheric scientists with the conceptual and practical tools to identify computational opportunities for quantum computing, formulate their own research problems in a quantum-compatible manner, and design and evaluate quantum or hybrid algorithms.
+
+Rather than introducing quantum computing solely through a sequence of gates and established algorithms, the tutorial begins by independently examining the computational characteristics of quantum algorithms and atmospheric science problems. It then connects the two perspectives and concludes with a step-by-step worked example.
+
+## Table of Contents
+
+### 1. Understanding Quantum Algorithms
+
+**1.1. Overview of Quantum Computing and Quantum Algorithms**
+
+- Classical versus quantum computation
+- Quantum information representation and processing
+- Superposition, interference, and entanglement
+- General structure of quantum algorithms
+
+**1.2. Strengths of Quantum Algorithms**
+
+- Representation of high-dimensional states
+- Quantum interference and computational speedup
+- Exploiting mathematical structures
+- Computational complexity and quantum advantage
+
+**1.3. Limitations of Quantum Algorithms**
+
+- Data encoding and state preparation
+- Measurement and information extraction
+- Quantum circuit depth and hardware noise
+- End-to-end computational cost
+
+**1.4. Major Classes of Quantum Algorithms**
+
+- Searching and optimization
+- Linear algebra
+- Sampling and estimation
+- Simulation of dynamical systems
+
+### 2. Understanding Computational Problems in Atmospheric Science
+
+**2.1. Major Computational Problems in Atmospheric Science**
+
+- Numerical weather prediction
+- Data assimilation
+- Ensemble forecasting
+- Uncertainty quantification
+- Parameter estimation and optimization
+
+**2.2. Mathematical Characteristics of Atmospheric Problems**
+
+- High-dimensional state spaces
+- Nonlinear and chaotic dynamics
+- Multiscale interactions
+- Stochasticity and uncertainty
+- Spatial and temporal correlations
+
+**2.3. Computational Structures of Atmospheric Problems**
+
+- Differential equations
+- Large-scale linear algebra
+- Optimization
+- Statistical sampling and estimation
+
+**2.4. Computational Bottlenecks and Limitations**
+
+- Computational and memory requirements
+- Repeated evaluations of dynamical models
+- Ensemble size and statistical accuracy
+- Trade-offs between resolution, accuracy, and computational cost
+
+### 3. Connecting Quantum Algorithms with Atmospheric Science
+
+**3.1. Identifying Opportunities for Quantum Computing**
+
+| Atmospheric computation | Candidate quantum approach |
+| --- | --- |
+| Large-scale linear algebra | Quantum linear algebra |
+| Ensemble statistics | Quantum amplitude estimation |
+| Parameter optimization | Quantum optimization |
+| Nonlinear dynamics | Quantum-assisted numerical methods |
+| Uncertainty quantification | Quantum sampling and estimation |
+
+These correspondences identify candidate approaches, not guarantees of computational advantage.
+
+**3.2. Reformulating Atmospheric Problems**
+
+- Identifying relevant inputs and outputs
+- Defining computational objectives
+- Extracting mathematical structures
+- Transforming classical problems into quantum-compatible forms
+
+**3.3. Designing Quantum and Hybrid Algorithms**
+
+- Classical preprocessing
+- Quantum subroutines
+- Classical postprocessing
+- Hybrid computational workflows
+
+**3.4. Evaluating the Potential Quantum Advantage**
+
+- Comparison with classical algorithms
+- Input and output costs
+- Computational complexity
+- Accuracy and resource requirements
+- Practical versus theoretical quantum advantage
+
+### 4. Hands-on Tutorial: From an Atmospheric Problem to a Quantum Algorithm
+
+**4.1. Definition of a Simplified Atmospheric Problem**
+
+**4.2. Classical Formulation and Baseline Algorithm**
+
+**4.3. Identification of the Computational Bottleneck**
+
+**4.4. Quantum Reformulation of the Problem**
+
+**4.5. Construction of the Quantum Algorithm**
+
+**4.6. Step-by-Step Implementation**
+
+**4.7. Comparison with Classical Results**
+
+**4.8. Limitations and Extensions to Realistic Atmospheric Problems**
+
+A Lorenz-63 ensemble problem is a potential worked example. The specific problem and quantum algorithm remain to be selected.
+
+## Learning Outcomes
+
+| Section | Guiding question |
+| --- | --- |
+| 1 | What kinds of computations can quantum computers perform effectively? |
+| 2 | Why are our atmospheric science problems computationally challenging? |
+| 3 | Which parts of those problems are suitable candidates for quantum algorithms, and how can we design such algorithms? |
+| 4 | How can we implement, verify, and evaluate these algorithms? |
