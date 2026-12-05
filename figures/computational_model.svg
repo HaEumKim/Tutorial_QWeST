@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="265" viewBox="0 0 900 265" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum computing as a mathematical model</title>
+  <desc id="desc">A normalized vector x is transformed by a unitary matrix U into y, and measurement returns an index i with probability equal to the squared magnitude of the corresponding component of y.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#536377"/>
+    </marker>
+  </defs>
+  <rect width="900" height="265" rx="12" fill="#ffffff"/>
+  <g stroke-width="1.5">
+    <rect x="16" y="16" width="250" height="224" rx="12" fill="#f5f8fc" stroke="#bac9dd"/>
+    <rect x="325" y="16" width="250" height="224" rx="12" fill="#f5f8fc" stroke="#bac9dd"/>
+    <rect x="634" y="16" width="250" height="224" rx="12" fill="#f4f9f7" stroke="#b9d4c9"/>
+  </g>
+  <g fill="#172a40" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-weight="bold" font-size="20">
+      <text x="141" y="48">1. Input</text>
+      <text x="450" y="48">2. Computation</text>
+      <text x="759" y="48">3. Output</text>
+    </g>
+    <g font-size="15" fill="#536377">
+      <text x="141" y="222">Normalized vector</text>
+      <text x="450" y="222">Unitary transformation</text>
+      <text x="759" y="222">Random sample</text>
+    </g>
+    <g font-family="Georgia, serif" font-size="24">
+      <text x="76" y="126" font-style="italic">x =</text>
+      <text x="159" y="86">x₁</text>
+      <text x="159" y="111">x₂</text>
+      <text x="159" y="135">⋮</text>
+      <text x="159" y="159">x<tspan baseline-shift="sub" font-size="15">N</tspan></text>
+      <text x="141" y="194" font-size="19">‖x‖₂ = 1</text>
+      <text x="365" y="126" font-style="italic">U =</text>
+      <text x="421" y="94">u₁₁</text>
+      <text x="450" y="94">⋯</text>
+      <text x="496" y="94">u₁<tspan baseline-shift="sub" font-size="15">N</tspan></text>
+      <text x="421" y="124">⋮</text>
+      <text x="450" y="124">⋱</text>
+      <text x="496" y="124">⋮</text>
+      <text x="421" y="154">u<tspan baseline-shift="sub" font-size="15">N1</tspan></text>
+      <text x="450" y="154">⋯</text>
+      <text x="496" y="154">u<tspan baseline-shift="sub" font-size="15">NN</tspan></text>
+      <text x="450" y="194" font-size="19">y = Ux,  U†U = I</text>
+      <text x="759" y="134" font-size="48" font-style="italic" fill="#23634e">i</text>
+      <text x="759" y="194" font-size="19">p(i) = |y<tspan baseline-shift="sub" font-size="13">i</tspan>|²</text>
+    </g>
+  </g>
+  <g stroke="#536377" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M131 69 H122 V170 H131 M185 69 H194 V170 H185"/>
+    <path d="M405 75 H398 V166 H405 M519 75 H526 V166 H519"/>
+    <path d="M273 122 H316" marker-end="url(#arrow)"/>
+    <path d="M582 122 H625" marker-end="url(#arrow)"/>
+  </g>
+  <rect x="718" y="75" width="82" height="82" rx="12" fill="none" stroke="#8eb6a5" stroke-width="1.5"/>
+</svg>
